@@ -9,7 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-chieflyambitious-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chieflyambitious/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-chieflyambitious-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/chieflyambitious/)
 [![Email](https://img.shields.io/badge/Email-ankitpathak7696%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitpathak7696@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-chieflyambitious-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chieflyambitious)
 
 </div>
 
@@ -74,7 +73,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chieflyambitious&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Ankit Pathak GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chieflyambitious&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chieflyambitious&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Ankit Pathak GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chieflyambitious&layout=compact&hide=dart,objective-c,swift,html&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
 
 </div>
